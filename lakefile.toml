@@ -1,4 +1,4 @@
-name = "Erdos1084UpperD2"
+name = "ErdosBundle2"
 version = "0.1.0"
 defaultTargets = ["Challenge", "Solution"]
 
@@ -13,4 +13,4 @@ roots = ["Challenge"]
 
 [[lean_lib]]
 name = "Solution"
-roots = ["Solution"]
+roots = ["Solution", "Solution.Erdos1004", "Solution.Erdos965", "Solution.Erdos862", "Solution.Erdos816", "Solution.Erdos812", "Solution.Erdos808", "Solution.Erdos781", "Solution.Erdos717", "Solution.EulerBrick"]

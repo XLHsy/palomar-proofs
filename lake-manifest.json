@@ -111,7 +111,7 @@
       "configFile": "lakefile.toml"
     }
   ],
-  "name": "Erdos1084UpperD2",
+  "name": "ErdosBundle2",
   "lakeDir": ".lake",
   "fixedToolchain": false
 }

@@ -1,40 +1,20 @@
-name: Palomar full preflight
+name: Palomar bundle preflight
 on:
   push:
-    branches: [palomar-20261212-batch]
+    branches: [palomar-bundle-2-20261212]
+  workflow_dispatch:
+
 permissions:
   contents: read
+
 jobs:
-  check-erdos-1084:
+  preflight:
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
     with:
       repository: ${{ github.repository }}
       commit: ${{ github.sha }}
       pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
-      request_id: dc132dce3371
+      request_id: xlhsyb2dec12
       mode: full
       execution_profile: palomar-standard-v1
-      options: >-
-        {"project_path":"erdos_1084","comparator_config_path":"erdos_1084/comparator.json","formalization_metadata_path":"erdos_1084/formalization.yaml","authorization_relationship":"I have approval from a responsible author or maintainer"}
-  check-erdos-965:
-    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
-    with:
-      repository: ${{ github.repository }}
-      commit: ${{ github.sha }}
-      pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
-      request_id: 6930a15014a6
-      mode: full
-      execution_profile: palomar-standard-v1
-      options: >-
-        {"project_path":"erdos_965","comparator_config_path":"erdos_965/comparator.json","formalization_metadata_path":"erdos_965/formalization.yaml","authorization_relationship":"I have approval from a responsible author or maintainer"}
-  check-erdos-812:
-    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
-    with:
-      repository: ${{ github.repository }}
-      commit: ${{ github.sha }}
-      pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
-      request_id: 6b58b0c65f1f
-      mode: full
-      execution_profile: palomar-standard-v1
-      options: >-
-        {"project_path":"erdos_812","comparator_config_path":"erdos_812/comparator.json","formalization_metadata_path":"erdos_812/formalization.yaml","authorization_relationship":"I have approval from a responsible author or maintainer"}
+      options: '{"comparator_config_path":"comparator.json","formalization_metadata_path":"formalization.yaml","authorization_relationship":"I have approval from a responsible author or maintainer"}'

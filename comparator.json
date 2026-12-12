@@ -1,0 +1,38 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Erdos1004.erdos_1004.variants.le_of_isDistinctTotientRun",
+    "Erdos965.erdos_965.variants.generalization",
+    "Erdos862.erdos_862.variants.lower_bound",
+    "Erdos816.erdos_816.variants.chen_ma",
+    "Erdos812.erdos_812.variants.lower_bound",
+    "Erdos808.erdos_808.variants.positive",
+    "Erdos781.erdos_781.variants.brown_erdos_freedman",
+    "Erdos717.erdos_717.variants.erdos_fajtlowicz",
+    "EulerBrick.cuboid_perfect_euler_brick"
+  ],
+  "definition_names": [
+    "IsSidon",
+    "Set.IsMaximalSidonSetIn",
+    "Erdos862.numMaximalSidonSets",
+    "Erdos808.edgeValues",
+    "Erdos808.edgeSums",
+    "Erdos808.edgeProducts",
+    "Erdos781.IsDescendingWave",
+    "Erdos781.f",
+    "EulerBrick.IsEulerBrick",
+    "EulerBrick.IsPerfectCuboid",
+    "EulerBrick.CuboidOneFor",
+    "EulerBrick.CuboidOne",
+    "EulerBrick.CuboidTwoFor",
+    "EulerBrick.CuboidTwo",
+    "EulerBrick.CuboidThreeFor",
+    "EulerBrick.CuboidThree"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,308 @@
+version: v0.4
+project:
+  name: Eight Erdős results and a conditional theorem on perfect cuboids
+  description: The eight results concern consecutive distinct totients, a colouring of real sums, maximal
+    Sidon sets, equal-degree paths, differences of Ramsey numbers, a graph sum-product counterexample,
+    descending waves and clique subdivisions. It also includes Sharipov's conditional result on perfect
+    cuboids, assuming the three Cuboid irreducibility conjectures.
+  authors:
+  - znhjsnb
+  license: Apache-2.0
+  responsible_maintainers:
+  - znhjsnb
+classification:
+  arxiv:
+  - math.NT
+  - math.LO
+  - math.CO
+  - math.AC
+  msc2020:
+  - 11B75
+  - 11N99
+  - 03E05
+  - 03E10
+  - 05C35
+  - 05D10
+  - 05D05
+  - 11B30
+  - 11B25
+  - 11D41
+  - 12E05
+sources:
+- title: Some problems and results in number theory
+  authors:
+  - Paul Erdős
+  type: paper
+  id: https://www.renyi.hu/~p_erdos/1985-32.pdf
+  location: Number Theory and Combinatorics, Japan 1984 (1985), p. 67
+  relationship: adapts
+  author_endorsement: not-contacted
+  note: Erdős announces a strict upper bound on distinct totient run lengths with exponent constant 1,
+    crediting joint work with Carl Pomerance and András Sárközy. The Lean theorem gives a non-strict bound
+    with some positive exponent constant.
+- title: 'Erdős Problem #1004'
+  id: https://www.erdosproblems.com/1004
+  type: web discussion
+  location: erdosproblems.com/1004
+  relationship: background
+  author_endorsement: not-contacted
+  note: States the open existence question about long runs of pairwise distinct totient values.
+- title: A Certain 2-Coloring of the Reals
+  authors:
+  - Péter Komjáth
+  id: https://doi.org/10.14321/realanalexch.41.1.0227
+  type: paper
+  location: Corollary 2, Real Analysis Exchange 41(1), 2015/2016
+  relationship: adapts
+  author_endorsement: not-contacted
+  note: The Lean proof uses Komjáth's reduction from k-term sums to pair sums to rule out monochromatic
+    k-term sums on every uncountable subset of the reals for a single colouring.
+- title: Sums and Anti-Ramsey Colourings of ℝ
+  authors:
+  - Dániel T. Soukup
+  - William Weiss
+  id: https://danieltsoukup.github.io/academic/finset_colouring.pdf
+  type: preprint
+  location: Corollary 3.2
+  relationship: independently-proves
+  author_endorsement: not-contacted
+  note: Corollary 3.2 gives the two-colouring whose existence is equivalent to Erdos965.erdos_965.variants.generalization.
+- title: Erdős Problem 965
+  id: https://www.erdosproblems.com/965
+  type: web discussion
+  location: erdosproblems.com/965
+  relationship: background
+  author_endorsement: not-contacted
+  note: Provides the original question about monochromatic pairwise sums and context for the k-term variant.
+- title: Hypergraph containers
+  authors:
+  - David Saxton
+  - Andrew Thomason
+  type: paper
+  id: https://doi.org/10.1007/s00222-014-0562-8
+  location: Inventiones Mathematicae (2015), Theorem 2.11
+  relationship: adapts
+  author_endorsement: not-contacted
+  note: Reports the lower bound of 2^((1.16 + o(1)) * sqrt(N)) for all Sidon subsets of {1, ..., N}. The
+    formalized bound for maximal Sidon sets is a consequence of this count and the asymptotic size bound
+    for Sidon sets.
+- title: Online containers for hypergraphs, with applications to linear equations
+  authors:
+  - David Saxton
+  - Andrew Thomason
+  type: paper
+  id: https://doi.org/10.1016/j.jctb.2016.05.011
+  location: Journal of Combinatorial Theory, Series B (2016), Theorem 1.10 and Section 5
+  relationship: adapts
+  author_endorsement: not-contacted
+  note: Proves the lower bound for all Sidon sets. Each Sidon set extends to a maximal one, and each maximal
+    set has at most 2^((1 + o(1)) * sqrt(N)) subsets, yielding the exponent 0.16 in Erdos862.erdos_862.variants.lower_bound.
+- title: 'Erdős Problem #862 (Maximal Sidon sets lower bound)'
+  id: https://www.erdosproblems.com/862
+  type: web discussion
+  location: Problem 862
+  relationship: background
+  author_endorsement: not-contacted
+  note: Records the original Cameron–Erdős question on the number of maximal Sidon sets and explains how
+    the known lower bound follows.
+- title: A problem of Erdős and Hajnal on paths with equal-degree endpoints
+  authors:
+  - Kaizhe Chen
+  - Jie Ma
+  id: https://doi.org/10.1016/j.jctb.2026.01.006
+  type: paper
+  location: Theorem 2, Journal of Combinatorial Theory, Series B 179 (2026)
+  relationship: adapts
+  author_endorsement: not-contacted
+  note: Erdos816.erdos_816.variants.chen_ma proves the path-existence direction of Theorem 2 by assuming
+    the graph is outside the complete bipartite exceptional case.
+- title: 'Erdős Problem #816'
+  authors:
+  - Thomas Bloom
+  id: https://www.erdosproblems.com/816
+  type: web discussion
+  location: Problem 816
+  relationship: background
+  author_endorsement: not-contacted
+  note: Records the original Erdős–Hajnal question about length-three paths with equal-degree endpoints.
+- title: On the Difference between Consecutive Ramsey Numbers
+  authors:
+  - Stefan A. Burr
+  - Paul Erdős
+  - Ralph J. Faudree
+  - R. H. Schelp
+  id: https://users.renyi.hu/~p_erdos/1989-21.pdf
+  type: paper
+  location: Corollary to Theorem 1, Utilitas Mathematica 35 (1989), p. 115
+  relationship: adapts
+  author_endorsement: not-contacted
+  note: Erdos812.erdos_812.variants.lower_bound proves the bound R(n+1) - R(n) >= 4n - 8 for n >= 2, which
+    follows by taking equal arguments in the corollary.
+- title: 'Erdős Problem #812'
+  id: https://www.erdosproblems.com/812
+  type: web discussion
+  location: erdosproblems.com/812
+  relationship: background
+  author_endorsement: not-contacted
+  note: States the open questions on gaps between consecutive diagonal Ramsey numbers and records the
+    known lower bound.
+- title: Sums, products, and ratios along the edges of a graph
+  authors:
+  - Noga Alon
+  - Imre Ruzsa
+  - József Solymosi
+  id: https://doi.org/10.5565/PUBLMAT6412006
+  type: paper
+  location: Theorem 3, Publicacions Matemàtiques 64(1) (2020), 143–155
+  relationship: adapts
+  author_endorsement: not-contacted
+  note: Erdos808.erdos_808.variants.positive proves the positive-integer disproof implied by Theorem 3,
+    whose construction gives arbitrarily large graphs with enough edges to violate the conjectured bound
+    on the maximum of the edge sumset and product set sizes.
+- title: 'Erdős Problem #808'
+  id: https://www.erdosproblems.com/808
+  type: web discussion
+  relationship: background
+  author_endorsement: not-contacted
+  note: States the graph sum-product problem and gives context for the positive-integer disproof.
+- title: Quasi-progressions and descending waves
+  authors:
+  - T. C. Brown
+  - Paul Erdős
+  - A. R. Freedman
+  type: paper
+  id: https://www.sfu.ca/~vjungic/tbrown/tom-35.pdf
+  location: Theorem 4, Section 4, Journal of Combinatorial Theory, Series A 53 (1990), 81–95
+  relationship: independently-proves
+  author_endorsement: not-contacted
+  note: The Lean theorem proves both bounds in Theorem 4 for the two-colour threshold for monochromatic
+    k-term descending waves.
+- title: 'Erdős Problem #781'
+  id: https://www.erdosproblems.com/781
+  type: web discussion
+  relationship: background
+  author_endorsement: not-contacted
+  note: Gives the context for the original question of whether the lower bound is always attained.
+- title: On the conjecture of Hajós
+  authors:
+  - Paul Erdős
+  - Siemion Fajtlowicz
+  id: https://doi.org/10.1007/BF02579269
+  type: paper
+  location: Theorem 3, Combinatorica 1(2) (1981), 141–143
+  relationship: independently-proves
+  author_endorsement: not-contacted
+  note: Erdos717.erdos_717.variants.erdos_fajtlowicz proves the same lower bound of order sqrt(n)/log(n)
+    for the ratio of chromatic number to clique subdivision number for almost all labelled graphs on n
+    vertices.
+- title: 'Erdős Problem #717'
+  authors:
+  - Thomas F. Bloom
+  id: https://www.erdosproblems.com/717
+  type: web discussion
+  location: erdosproblems.com/717
+  relationship: background
+  author_endorsement: not-contacted
+  note: Presents the complementary upper-bound problem and gives context for the Erdős–Fajtlowicz lower
+    bound.
+- title: Perfect cuboids and irreducible polynomials (Sharipov, 2011)
+  id: https://arxiv.org/abs/1108.5348
+  type: paper
+  location: arXiv:1108.5348; FormalConjectures/Wikipedia/EulerBrick.lean
+  relationship: independently-proves
+  author_endorsement: not-contacted
+  note: Independently formalizes and proves EulerBrick.cuboid_perfect_euler_brick.
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures
+  relationship: builds-on
+  note: The alignment lists the exact target declarations for all nine results.
+- id: https://github.com/znhjsnb/palomar-proofs/tree/62b2eeac1984d8b767ee9cb8f4094c5ae02513b5
+  relationship: builds-on
+  note: The proof modules are unchanged copies of the original Solution.lean files. The Euler brick challenge
+    docstring for CuboidThree was corrected with the author's approval.
+status:
+  scope: This project proves the nine statements listed in alignment. The Euler brick result assumes CuboidOne,
+    CuboidTwo, and CuboidThree. The challenge uses placeholders for comparison and the solution modules
+    contain complete proofs.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    models:
+    - gpt-6.2-astra
+    framework: OpenAI Codex CLI
+    tool_setup: The source author reports agent-assisted proof generation and repair against frozen Formal
+      Conjectures statements, followed by Lean and Comparator checks. Each source project records its
+      own workflow and references.
+    prompting_notes: The source author asked for proofs of the frozen statements using standard axioms.
+      Exact prompts and individual run costs are unavailable.
+  notes: The upstream metadata describes the proof generation. A ChatGPT assistant prepared the combined
+    submission for XLHsy from the pinned projects, assembling statements, metadata, imports and build
+    configuration. The proof text is unchanged.
+fidelity:
+  divergences: The original theorem statements are retained in separate sections. The solution module
+    publicly imports the individual proof modules. Each result has its own scope as described in its source
+    documentation. The Euler brick theorem retains its original assumptions. The CuboidThree challenge
+    docstring now specifies the common gcd.
+review:
+  status: self-assessed
+  reviewers:
+  - znhjsnb
+  notes: The source projects report self-assessment by znhjsnb, including statement alignment and checks
+    on proof methods. This applies to the original files. No independent human review of the assembled
+    bundle is claimed. The maintainer confirmed the corrected Euler brick docstring.
+alignment:
+  namespace: ''
+  statements:
+  - source: FormalConjectures/ErdosProblems/1004.lean::Erdos1004.erdos_1004.variants.le_of_isDistinctTotientRun
+    lean: Erdos1004.erdos_1004.variants.le_of_isDistinctTotientRun
+    module: Challenge
+    status: proved
+    note: Exact statement match to FormalConjectures/ErdosProblems/1004.lean.
+  - source: FormalConjectures/ErdosProblems/965.lean::Erdos965.erdos_965.variants.generalization
+    lean: Erdos965.erdos_965.variants.generalization
+    module: Challenge
+    status: proved
+    note: Exact statement match to FormalConjectures/ErdosProblems/965.lean.
+  - source: FormalConjectures/ErdosProblems/862.lean::Erdos862.erdos_862.variants.lower_bound
+    lean: Erdos862.erdos_862.variants.lower_bound
+    module: Challenge
+    status: proved
+    note: Exact statement match to FormalConjectures/ErdosProblems/862.lean.
+  - source: FormalConjectures/ErdosProblems/816.lean::Erdos816.erdos_816.variants.chen_ma
+    lean: Erdos816.erdos_816.variants.chen_ma
+    module: Challenge
+    status: proved
+    note: Exact statement match to FormalConjectures/ErdosProblems/816.lean.
+  - source: FormalConjectures/ErdosProblems/812.lean::Erdos812.erdos_812.variants.lower_bound
+    lean: Erdos812.erdos_812.variants.lower_bound
+    module: Challenge
+    status: proved
+    note: Exact statement match to FormalConjectures/ErdosProblems/812.lean.
+  - source: FormalConjectures/ErdosProblems/808.lean::Erdos808.erdos_808.variants.positive
+    lean: Erdos808.erdos_808.variants.positive
+    module: Challenge
+    status: proved
+    note: Exact statement match to FormalConjectures/ErdosProblems/808.lean.
+  - source: FormalConjectures/ErdosProblems/781.lean::Erdos781.erdos_781.variants.brown_erdos_freedman
+    lean: Erdos781.erdos_781.variants.brown_erdos_freedman
+    module: Challenge
+    status: proved
+    note: Exact statement match to FormalConjectures/ErdosProblems/781.lean.
+  - source: FormalConjectures/ErdosProblems/717.lean::Erdos717.erdos_717.variants.erdos_fajtlowicz
+    lean: Erdos717.erdos_717.variants.erdos_fajtlowicz
+    module: Challenge
+    status: proved
+    note: Exact statement match to FormalConjectures/ErdosProblems/717.lean.
+  - source: FormalConjectures/Wikipedia/EulerBrick.lean::EulerBrick.cuboid_perfect_euler_brick
+    lean: EulerBrick.cuboid_perfect_euler_brick
+    module: Challenge
+    status: proved
+    note: Exact statement match to FormalConjectures/Wikipedia/EulerBrick.lean.
+acknowledgements: Lean 4, Mathlib, Thomas Bloom's Erdos Problems database (where applicable), and the
+  Google DeepMind Formal Conjectures repository.
