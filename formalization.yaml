@@ -17,14 +17,14 @@ classification:
   - math.CO
   - math.AC
   msc2020:
-  - 11B75
-  - 11N99
-  - 03E05
-  - 05C35
-  - 05D10
-  - 11B30
-  - 11D41
-  - 12E05
+  - '11B75'
+  - '11N99'
+  - '03E05'
+  - '05C35'
+  - '05D10'
+  - '11B30'
+  - '11D41'
+  - '12E05'
 sources:
 - title: Some problems and results in number theory
   authors:

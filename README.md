@@ -22,7 +22,7 @@ Formalizations by [znhjsnb](https://github.com/znhjsnb). XLHsy prepared this col
 
 Lean 4 formalization of erdos_1004.variants.le_of_isDistinctTotientRun bounding the length of consecutive integers with distinct Euler totient values.
 
-### Erdos Problem 965: Generalization of Erdos-Szekeres / Sumset Variant
+### Erdos Problem 965: Monochromatic k-Term Sumset Colouring on Uncountable Sets
 
 There is a single two-colouring of the reals such that, for every integer k ≥ 2 and every uncountable subset A of the reals, the sums of k distinct elements of A take both colours.
 

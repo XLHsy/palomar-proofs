@@ -35,9 +35,10 @@ def IsDistinctTotientRun (n K : ℕ) : Prop :=
   (Set.Icc (n + 1) (n + K)).InjOn totient
 
 /--
-Erdős, Pomerance, and Sárközy [EPS87] proved that there is a constant c > 0 such that,
-for all sufficiently large n and every K, if the values φ(n+k) for 1 ≤ k ≤ K are all distinct,
-then K ≤ n / exp(c (log n)^{1/3}).
+Erdős (1985) announced a bound from joint work with Pomerance and Sárközy.
+This theorem formalizes the non-strict weakening: there is a constant c > 0
+such that, for all sufficiently large n and every K, if the values φ(n+k)
+for 1 ≤ k ≤ K are all distinct, then K ≤ n / exp(c (log n)^{1/3}).
 -/
 theorem erdos_1004.variants.le_of_isDistinctTotientRun :
     ∃ (c : ℝ) (hc : c > 0),
@@ -60,7 +61,7 @@ all sums $a + b$ for $a, b ∈ A, a ≠ b$ have the same colour?
 - [Er75b] Erdős, Paul, Problems and results in combinatorial number theory. Journées Arithmétiques de Bordeaux (Conf., Univ. Bordeaux, Bordeaux, 1974) (1975), 295-310.
 - [HLS17] Hindman, Neil and Leader, Imre and Strauss, Dona, Pairwise sums in colourings of the reals. Abh. Math. Semin. Univ. Hambg. (2017), 275--287.
 - [Ko16] Komjáth, Péter, A certain 2-coloring of the reals. Real Anal. Exchange (2016), 227--231.
-- [SWCol] Sokoup Dániel and Weiss, William, Sums and Anti-Ramsey Colourings of ℝ. https://danieltsoukup.github.io/academic/finset_colouring.pdf
+- [SWCol] Dániel T. Soukup and Weiss, William, Sums and Anti-Ramsey Colourings of ℝ. https://danieltsoukup.github.io/academic/finset_colouring.pdf
 -/
 
 @[expose] public section
